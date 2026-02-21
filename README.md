@@ -2,7 +2,7 @@
 
 **Interactive visualization of the complete diffusion process** — forward noising and reverse denoising with text guidance using Stable Diffusion v1.5.
 
-![Preview Strip](preview_strip.png)
+![Preview Strip](outputs/preview_strip.png)
 
 https://github.com/Khushangz/Diffusion_Vision_guidance/assets/your-user-id/noise_denoise.mp4
 
