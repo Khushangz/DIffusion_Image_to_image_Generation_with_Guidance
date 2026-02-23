@@ -4,7 +4,7 @@
 
 ![Preview Strip](outputs/preview_strip.png)
 
-https://github.com/Khushangz/Diffusion_Vision_guidance/assets/your-user-id/noise_denoise.mp4
+![noising and denosing](diffusion.gif)
 
 ---
 
