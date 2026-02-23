@@ -1,8 +1,11 @@
 # Diffusion Vision Guidance
 
 **Interactive visualization of the complete diffusion process** — forward noising and reverse denoising with text guidance using Stable Diffusion v1.5.
+# Diffusion Vision Guidance
 
 ![noising and denosing](diffusion.gif)
+
+---
 
 ![Preview Strip](outputs/preview_strip.png)
 
