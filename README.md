@@ -13,12 +13,12 @@
 
 ---
 
-## 🎯 Overview
+##  Overview
 
 This project demonstrates how diffusion models work by capturing **every single step** of both the forward and reverse diffusion processes:
 
-- **🔵 Forward Pass** — Original image progressively destroyed by adding Gaussian noise
-- **🟢 Reverse Pass** — Noised image reconstructed step-by-step, guided by a text prompt
+- ** Forward Pass** — Original image progressively destroyed by adding Gaussian noise
+- ** Reverse Pass** — Noised image reconstructed step-by-step, guided by a text prompt
 
 The entire journey is saved as a video with live progress tracking.
 
@@ -36,7 +36,7 @@ The entire journey is saved as a video with live progress tracking.
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Installation
 ```bash
@@ -68,7 +68,7 @@ python diffusion_video.py
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 ### Forward Diffusion — q(x_t | x_0)
 
@@ -100,7 +100,7 @@ where:
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
                     ┌─────────────────────────┐
@@ -147,7 +147,7 @@ where:
 
 ---
 
-## 🎨 Customization
+## Customization
 
 ### Strength Parameter
 Controls how much the image is noised before denoising:
@@ -193,7 +193,7 @@ Controls prompt adherence:
 
 ---
 
-## 📚 References
+## References
 
 - **DDPM**: [Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239) — Ho et al., NeurIPS 2020
 - **DDIM**: [Denoising Diffusion Implicit Models](https://arxiv.org/abs/2010.02502) — Song et al., ICLR 2021
@@ -202,7 +202,7 @@ Controls prompt adherence:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions welcome! Feel free to:
 - Add support for different schedulers (DPM++, Euler, etc.)
@@ -212,15 +212,15 @@ Contributions welcome! Feel free to:
 
 ---
 
-## 📝 License
+## License
 
 MIT License — feel free to use this for educational purposes, research, or commercial projects.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 Built with:
-- [🤗 Diffusers](https://github.com/huggingface/diffusers) by Hugging Face
+- [Diffusers](https://github.com/huggingface/diffusers) by Hugging Face
 - [Stable Diffusion](https://github.com/CompVis/stable-diffusion) by CompVis/Stability AI
 - [CLIP](https://github.com/openai/CLIP) by OpenAI
